@@ -6,3 +6,6 @@ http://notes.brazen.ca/freetds-and-odbc-on-ubuntu.html
 
 3. Make a copy of the database.
 https://dev.mysql.com/doc/refman/5.6/en/mysqldump-copying-database.html
+
+4. Setup Rails app on Apache
+https://www.digitalocean.com/community/tutorials/how-to-deploy-a-rails-app-with-passenger-and-apache-on-ubuntu-14-04
